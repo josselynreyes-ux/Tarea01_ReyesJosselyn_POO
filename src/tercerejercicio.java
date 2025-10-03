@@ -23,3 +23,4 @@ public class tercerejercicio {
 
     }
 }
+/*Estoy en la clase de POO son las 12:12 hay que pedir deseooo.

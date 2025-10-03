@@ -6,6 +6,7 @@ public class primerejercicio {
         Scanner producto = new Scanner(System.in);
 
         System.out.println("+++ BIENVENIDO A MERCADITO +++");
+        /*Estoy en la clase de POO son las 12:10 y tengo mucha hambre y sueñito */
 
         System.out.println("Ingrese el tipo de producto plastico a llevar: ");
         String compra = producto.nextLine();
